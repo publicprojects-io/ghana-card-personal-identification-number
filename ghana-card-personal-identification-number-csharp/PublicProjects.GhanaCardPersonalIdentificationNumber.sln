@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.GhanaCardPersonalIdentificationNumber", "src\PublicProjects.GhanaCardPersonalIdentificationNumber\PublicProjects.GhanaCardPersonalIdentificationNumber.csproj", "{B4C3863E-72A7-58A6-9199-0F001AEE0748}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.GhanaCardPersonalIdentificationNumber.Tests", "tests\PublicProjects.GhanaCardPersonalIdentificationNumber.Tests\PublicProjects.GhanaCardPersonalIdentificationNumber.Tests.csproj", "{AC08598C-29CE-5539-ACF1-2D2F37267D25}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4C3863E-72A7-58A6-9199-0F001AEE0748}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C3863E-72A7-58A6-9199-0F001AEE0748}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C3863E-72A7-58A6-9199-0F001AEE0748}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C3863E-72A7-58A6-9199-0F001AEE0748}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC08598C-29CE-5539-ACF1-2D2F37267D25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC08598C-29CE-5539-ACF1-2D2F37267D25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC08598C-29CE-5539-ACF1-2D2F37267D25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC08598C-29CE-5539-ACF1-2D2F37267D25}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B3DB868-CBCD-59ED-A840-BE91F5F4D743}
+	EndGlobalSection
+EndGlobal

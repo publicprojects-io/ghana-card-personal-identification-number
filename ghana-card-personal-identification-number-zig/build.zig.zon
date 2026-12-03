@@ -1,0 +1,16 @@
+.{
+    .name = .ghana_card_personal_identificati,
+    .version = "0.1.0",
+    .fingerprint = 0xe5a481134b306386, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
