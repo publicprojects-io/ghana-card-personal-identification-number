@@ -1,7 +1,7 @@
 ---
 title: "Specification: Ghana Card Personal Identification Number (PIN) (Ghana)"
 identifier: ghana-card-personal-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Ghana Card Personal Identification Number (PIN) |
 | Country | Ghana, ISO 3166 code `GH` |
 | Slug | `ghana-card-personal-identification-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`ghana-card-personal-identification-number`](https://github.com/publicprojects-io/ghana-card-personal-identification-number/tree/main/implementations/rust) (Rust) |
 

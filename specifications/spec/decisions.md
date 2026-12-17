@@ -1,7 +1,7 @@
 ---
 title: "Decisions: Ghana Card Personal Identification Number (PIN) (Ghana)"
 identifier: ghana-card-personal-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

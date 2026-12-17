@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Ghana Card Personal Identification Number (PIN) (Ghana)"
 identifier: ghana-card-personal-identification-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -136,5 +136,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `ghana-card-personal-identification-number` of `generator/defs/ghana-card-personal-identification-number/defs/rust.rs` in the Rust
+The reference implementation is section `ghana-card-personal-identification-number` of `ghana-card-personal-identification-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`ghana-card-personal-identification-number`](https://github.com/publicprojects-io/ghana-card-personal-identification-number/tree/main/implementations/rust).

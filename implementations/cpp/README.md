@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::ghana_card_p
 include(FetchContent)
 FetchContent_Declare(ghana_card_personal_identification_number
   GIT_REPOSITORY https://github.com/publicprojects-io/ghana-card-personal-identification-number.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(ghana_card_personal_identification_number)
 target_link_libraries(your_target PRIVATE publicprojects::ghana_card_personal_identification_number)
