@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "ghana-card-personal-identification-number"
+crate = "ghana-card-personal-identification-number"
+owner_team = "publicprojects-io/ghana-card-personal-identification-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Ghana"
+name_en = "Ghana"
+iso = "GH"
+
+[identifier]
+name = "Ghana Card Personal Identification Number (PIN)"
+name_en = "Ghana Card Personal Identification Number (PIN)"
+reference_title = "Ghana Card"
+reference_url = "https://en.wikipedia.org/wiki/Ghana_Card"
+description = "A three-letter prefix (GHA for citizens), a hyphen, a run of digits and a hyphen before a final check character (GHA-123456789-1). Sources disagree on the length of the digit run (eight, nine or ten), and the National Identification Authority does not publish the check-character algorithm, so check the prefix and shape, not the checksum."
+where_found = "Printed on the Ghana Card issued by the National Identification Authority (NIA); it is also the personal tax number (TIN) used by the Ghana Revenue Authority."
+format = "A three-letter prefix (GHA for citizens), a hyphen, a run of digits and a hyphen before a final check character (GHA-123456789-1). Sources disagree on the length of the digit run (eight, nine or ten), and the National Identification Authority does not publish the check-character algorithm, so check the prefix and shape, not the checksum."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

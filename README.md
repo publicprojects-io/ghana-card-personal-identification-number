@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/ghana-card-personal-identification-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/ghana-card-personal-identification-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/ghana-card-personal-identification-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Ghana Card](https://en.wikipedia.org/wiki/Ghana_Card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`ghana-card-personal-identification-number-c`](ghana-card-personal-identification-number-c/) | [README](ghana-card-personal-identification-number-c/README.md) | [spec](ghana-card-personal-identification-number-c/spec/index.md) |
-| C++ | [`ghana-card-personal-identification-number-cpp`](ghana-card-personal-identification-number-cpp/) | [README](ghana-card-personal-identification-number-cpp/README.md) | [spec](ghana-card-personal-identification-number-cpp/spec/index.md) |
-| C# | [`ghana-card-personal-identification-number-csharp`](ghana-card-personal-identification-number-csharp/) | [README](ghana-card-personal-identification-number-csharp/README.md) | [spec](ghana-card-personal-identification-number-csharp/spec/index.md) |
-| Elixir | [`ghana-card-personal-identification-number-elixir`](ghana-card-personal-identification-number-elixir/) | [README](ghana-card-personal-identification-number-elixir/README.md) | [spec](ghana-card-personal-identification-number-elixir/spec/index.md) |
-| Go | [`ghana-card-personal-identification-number-go`](ghana-card-personal-identification-number-go/) | [README](ghana-card-personal-identification-number-go/README.md) | [spec](ghana-card-personal-identification-number-go/spec/index.md) |
-| Java | [`ghana-card-personal-identification-number-java`](ghana-card-personal-identification-number-java/) | [README](ghana-card-personal-identification-number-java/README.md) | [spec](ghana-card-personal-identification-number-java/spec/index.md) |
-| JavaScript | [`ghana-card-personal-identification-number-javascript`](ghana-card-personal-identification-number-javascript/) | [README](ghana-card-personal-identification-number-javascript/README.md) | [spec](ghana-card-personal-identification-number-javascript/spec/index.md) |
-| Kotlin | [`ghana-card-personal-identification-number-kotlin`](ghana-card-personal-identification-number-kotlin/) | [README](ghana-card-personal-identification-number-kotlin/README.md) | [spec](ghana-card-personal-identification-number-kotlin/spec/index.md) |
-| PHP | [`ghana-card-personal-identification-number-php`](ghana-card-personal-identification-number-php/) | [README](ghana-card-personal-identification-number-php/README.md) | [spec](ghana-card-personal-identification-number-php/spec/index.md) |
-| Python | [`ghana-card-personal-identification-number-python`](ghana-card-personal-identification-number-python/) | [README](ghana-card-personal-identification-number-python/README.md) | [spec](ghana-card-personal-identification-number-python/spec/index.md) |
-| Ruby | [`ghana-card-personal-identification-number-ruby`](ghana-card-personal-identification-number-ruby/) | [README](ghana-card-personal-identification-number-ruby/README.md) | [spec](ghana-card-personal-identification-number-ruby/spec/index.md) |
-| Rust | [`ghana-card-personal-identification-number-rust`](ghana-card-personal-identification-number-rust/) | [README](ghana-card-personal-identification-number-rust/README.md) | [spec](ghana-card-personal-identification-number-rust/spec/index.md) |
-| Swift | [`ghana-card-personal-identification-number-swift`](ghana-card-personal-identification-number-swift/) | [README](ghana-card-personal-identification-number-swift/README.md) | [spec](ghana-card-personal-identification-number-swift/spec/index.md) |
-| TypeScript | [`ghana-card-personal-identification-number-typescript`](ghana-card-personal-identification-number-typescript/) | [README](ghana-card-personal-identification-number-typescript/README.md) | [spec](ghana-card-personal-identification-number-typescript/spec/index.md) |
-| Zig | [`ghana-card-personal-identification-number-zig`](ghana-card-personal-identification-number-zig/) | [README](ghana-card-personal-identification-number-zig/README.md) | [spec](ghana-card-personal-identification-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/ghana-card-personal-identification-number`](https://github.com/publicprojects-io/ghana-card-personal-identification-number),
+administered by the `publicprojects-io/ghana-card-personal-identification-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
